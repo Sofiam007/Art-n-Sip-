@@ -1,0 +1,641 @@
+
+
+
+/* SCROLL REVEAL ANIMATIONS */
+
+.scroll-reveal {
+    --reveal-x: 0px;
+    --reveal-y: 0px;
+    --reveal-duration: 1400ms;
+    --reveal-delay: 0ms;
+
+    opacity: 0;
+
+    translate: var(--reveal-x) var(--reveal-y);
+
+    transition:
+        opacity var(--reveal-duration) cubic-bezier(0.22, 1, 0.36, 1),
+        translate var(--reveal-duration) cubic-bezier(0.22, 1, 0.36, 1);
+
+    transition-delay: var(--reveal-delay);
+}
+
+
+.scroll-reveal.is-visible {
+    opacity: 1;
+
+    translate: 0 0;
+}
+
+
+
+
+
+/* DAS KONZEPT - LABEL */
+
+.concept-heading .section-label {
+    --reveal-y: 25px;
+
+    --reveal-duration: 1200ms;
+    --reveal-delay: 0ms;
+}
+
+
+
+
+
+/* DAS KONZEPT - HEADING */
+
+.concept-heading h2 {
+    --reveal-y: 45px;
+
+    --reveal-duration: 1600ms;
+    --reveal-delay: 150ms;
+}
+
+
+
+
+
+/* DAS KONZEPT - DESCRIPTION */
+
+.concept-heading p {
+    --reveal-y: 25px;
+
+    --reveal-duration: 1400ms;
+    --reveal-delay: 300ms;
+}
+
+
+
+
+
+/* PAINT - FADE LEFT */
+
+.paint-card {
+    --reveal-x: -70px;
+
+    --reveal-duration: 1800ms;
+    --reveal-delay: 400ms;
+}
+
+
+
+
+
+/* SIP - FADE UP */
+
+.drink-card {
+    --reveal-y: 70px;
+
+    --reveal-duration: 1800ms;
+    --reveal-delay: 600ms;
+}
+
+
+
+
+
+/* VIBE - FADE RIGHT */
+
+.music-card {
+    --reveal-x: 70px;
+
+    --reveal-duration: 1800ms;
+    --reveal-delay: 800ms;
+}
+
+
+
+
+
+/* PREVENT HORIZONTAL OVERFLOW */
+
+.first-section {
+    overflow: hidden;
+}
+
+
+
+
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .scroll-reveal {
+        opacity: 1;
+
+        translate: none;
+
+        transition: none;
+    }
+
+}
+
+/* ABOUT - SECTION HEADING */
+
+.about-heading {
+    --reveal-y: 25px;
+
+    --reveal-duration: 1200ms;
+    --reveal-delay: 0ms;
+}
+
+
+
+
+
+/* ABOUT - LEFT SIDE */
+
+.about-left {
+    --reveal-x: -90px;
+
+    --reveal-duration: 2000ms;
+    --reveal-delay: 150ms;
+}
+
+
+
+
+
+/* ABOUT - RIGHT SIDE */
+
+.about-right {
+    --reveal-x: 90px;
+
+    --reveal-duration: 2000ms;
+    --reveal-delay: 350ms;
+}
+
+
+/* MISSION - SECTION LABEL */
+
+.mission-label {
+    --reveal-y: 25px;
+
+    --reveal-duration: 1200ms;
+    --reveal-delay: 0ms;
+}
+
+
+
+
+
+/* MISSION - HEADING */
+
+.mission-heading h2 {
+    --reveal-y: 45px;
+
+    --reveal-duration: 1600ms;
+    --reveal-delay: 150ms;
+}
+
+
+
+
+
+/* MISSION - INTRODUCTION */
+
+.mission-intro {
+    --reveal-y: 25px;
+
+    --reveal-duration: 1400ms;
+    --reveal-delay: 300ms;
+}
+
+
+
+
+
+/* MISSION - TIMELINE SETTINGS */
+
+.mission-timeline {
+    --timeline-duration: 2500ms;
+    --timeline-delay: 300ms;
+
+    --timeline-dot-duration: 600ms;
+    --timeline-item-duration: 1800ms;
+
+    --timeline-item-distance: -70px;
+    --timeline-item-delay: 200ms;
+
+    --timeline-easing: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+
+
+
+
+/* MISSION - TIMELINE LINE */
+
+.mission-timeline.timeline-reveal::before {
+    transform: scaleX(0);
+    transform-origin: left center;
+
+    transition: transform var(--timeline-duration) linear;
+    transition-delay: var(--timeline-delay);
+}
+
+
+.mission-timeline.timeline-reveal.is-visible::before {
+    transform: scaleX(1);
+}
+
+
+
+
+
+/* MISSION - TIMELINE ITEM SETTINGS */
+
+.mission-caritas {
+    --timeline-point-position: 0;
+}
+
+
+.mission-future {
+    --timeline-point-position: 0.55;
+}
+
+
+.mission-item {
+    --timeline-point-delay: calc(
+        var(--timeline-delay) +
+        var(--timeline-duration) * var(--timeline-point-position)
+    );
+}
+
+
+
+
+
+/* MISSION - TIMELINE DOTS */
+
+.mission-timeline.timeline-reveal .mission-dot {
+    opacity: 0;
+
+    scale: 0;
+
+    transition:
+        opacity var(--timeline-dot-duration) var(--timeline-easing),
+        scale var(--timeline-dot-duration) var(--timeline-easing),
+        transform 0.5s ease,
+        box-shadow 0.5s ease;
+
+    transition-delay:
+        var(--timeline-point-delay),
+        var(--timeline-point-delay),
+        0ms,
+        0ms;
+}
+
+
+.mission-timeline.timeline-reveal.is-visible .mission-dot {
+    opacity: 1;
+
+    scale: 1;
+}
+
+
+
+
+
+/* MISSION - TIMELINE CONTENT */
+
+.mission-timeline.timeline-reveal .mission-item-heading,
+.mission-timeline.timeline-reveal .mission-item h4,
+.mission-timeline.timeline-reveal .mission-item p {
+    opacity: 0;
+
+    translate: var(--timeline-item-distance) 0;
+
+    transition:
+        opacity var(--timeline-item-duration) var(--timeline-easing),
+        translate var(--timeline-item-duration) var(--timeline-easing);
+
+    transition-delay: calc(
+        var(--timeline-point-delay) +
+        var(--timeline-item-delay)
+    );
+}
+
+
+.mission-timeline.timeline-reveal.is-visible .mission-item-heading,
+.mission-timeline.timeline-reveal.is-visible .mission-item h4,
+.mission-timeline.timeline-reveal.is-visible .mission-item p {
+    opacity: 1;
+
+    translate: 0 0;
+}
+
+
+
+
+
+/* MISSION - PREVENT HORIZONTAL OVERFLOW */
+
+.mission-section {
+    overflow: hidden;
+}
+
+
+
+
+
+/* MISSION - REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .mission-timeline.timeline-reveal::before {
+        transform: none;
+
+        transition: none;
+    }
+
+
+    .mission-timeline.timeline-reveal .mission-dot {
+        opacity: 1;
+
+        scale: 1;
+
+        transition: none;
+    }
+
+
+    .mission-timeline.timeline-reveal .mission-item-heading,
+    .mission-timeline.timeline-reveal .mission-item h4,
+    .mission-timeline.timeline-reveal .mission-item p {
+        opacity: 1;
+
+        translate: none;
+
+        transition: none;
+    }
+
+}
+
+/* EVENTS - SECTION LABEL */
+
+.events-heading .section-label {
+    --reveal-y: 25px;
+
+    --reveal-duration: 1200ms;
+    --reveal-delay: 0ms;
+}
+
+
+
+
+
+/* EVENTS - HEADING */
+
+.events-heading h2 {
+    --reveal-y: 45px;
+
+    --reveal-duration: 1600ms;
+    --reveal-delay: 150ms;
+}
+
+
+
+
+
+/* EVENTS - CALENDAR */
+
+.events-calendar-side {
+    --reveal-x: -90px;
+
+    --reveal-duration: 2000ms;
+    --reveal-delay: 200ms;
+}
+
+
+
+
+
+/* EVENTS - CONTENT */
+
+.events-content {
+    --reveal-x: 90px;
+
+    --reveal-duration: 2000ms;
+    --reveal-delay: 350ms;
+}
+
+/* CONTACT - SECTION LABEL */
+
+.contact-heading .section-label {
+    --reveal-y: 25px;
+
+    --reveal-duration: 1200ms;
+    --reveal-delay: 0ms;
+}
+
+
+
+
+
+/* CONTACT - HEADING */
+
+.contact-heading h2 {
+    --reveal-y: 45px;
+
+    --reveal-duration: 1600ms;
+    --reveal-delay: 150ms;
+}
+
+
+
+
+
+/* CONTACT - INSTAGRAM */
+
+.contact-instagram {
+    --reveal-x: -90px;
+
+    --reveal-duration: 2000ms;
+    --reveal-delay: 300ms;
+}
+
+
+
+
+
+/* CONTACT - EMAIL */
+
+.contact-email {
+    --reveal-x: 90px;
+
+    --reveal-duration: 2000ms;
+    --reveal-delay: 450ms;
+}
+
+/* HERO - ENTRANCE ANIMATION */
+
+.hero-content h1,
+.hero-content h2,
+.hero-content p {
+    --hero-reveal-distance: -60px;
+
+    animation-name: hero-reveal;
+    animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+    animation-fill-mode: both;
+}
+
+
+
+
+
+/* HERO - MAIN HEADING */
+
+.hero-content h1 {
+    animation-duration: 2000ms;
+    animation-delay: 100ms;
+}
+
+
+
+
+
+/* HERO - SUBHEADING */
+
+.hero-content h2 {
+    animation-duration: 1800ms;
+    animation-delay: 400ms;
+}
+
+
+
+
+
+/* HERO - DESCRIPTION */
+
+.hero-content p {
+    animation-duration: 1800ms;
+    animation-delay: 700ms;
+}
+
+
+
+
+
+/* HERO - KEYFRAMES */
+
+@keyframes hero-reveal {
+
+    from {
+        opacity: 0;
+
+        translate: var(--hero-reveal-distance) 0;
+    }
+
+    to {
+        opacity: 1;
+
+        translate: 0 0;
+    }
+
+}
+
+
+
+
+
+/* HERO - TABLET ANIMATION */
+
+@media screen and (min-width: 768px) and (max-width: 1023px) {
+
+    .hero-content h1,
+    .hero-content h2,
+    .hero-content p {
+        --hero-reveal-distance: -40px;
+    }
+
+}
+
+
+
+
+
+/* HERO - MOBILE ANIMATION */
+
+@media screen and (max-width: 767px) {
+
+    .hero-content h1,
+    .hero-content h2,
+    .hero-content p {
+        --hero-reveal-distance: -25px;
+    }
+
+}
+
+
+
+
+
+/* HERO - REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .hero-content h1,
+    .hero-content h2,
+    .hero-content p {
+        animation: none;
+
+        opacity: 1;
+
+        translate: none;
+    }
+
+}
+
+
+
+/* impressum */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .impressum-back,
+    .impressum-heading,
+    .impressum-content {
+        animation: none;
+    }
+
+
+    .impressum-back i {
+        transition: none;
+    }
+
+}
+
+
+
+/* datenetwas */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .datenschutz-page,
+    html:has(.datenschutz-page) {
+        scroll-behavior: auto;
+    }
+
+
+    .datenschutz-content {
+        animation: none;
+    }
+
+
+    .datenschutz-item a,
+    .datenschutz-external-link i,
+    .datenschutz-top,
+    .datenschutz-top i {
+        transition: none;
+    }
+
+
+    .datenschutz-top:is(:hover, :focus-visible) i,
+    .datenschutz-external-link:is(:hover, :focus-visible) i {
+        transform: none;
+    }
+
+}

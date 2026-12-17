@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Art’n’Sip Vienna</title>
+
+
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/mobile.css">
+    <link rel="stylesheet" href="/css/tablet.css">
+    <link rel="stylesheet" href="/css/animation.css">
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=League+Gothic&display=swap" rel="stylesheet">
+
+</head><body>
+
+    <header>
+
+        <nav class="topnav" id="myTopnav" aria-label="Hauptnavigation">
+
+            <a href="index.html" class="logo">
+               <img src="/pic/artnsip-logo.svg" alt="">
+            </a>
+
+            <button class="icon"
+                    id="menu-toggle"
+                    aria-label="Menü öffnen"
+                    aria-expanded="false"
+                    type="button">
+
+                <i class="fa-solid fa-bars"></i>
+
+            </button>
+
+            <ul>
+
+                <li>
+                    <a href="index.html"
+                       class="paint-link"
+                       data-text="Startseite">Startseite</a>
+                </li>
+
+                <li>
+                    <a href="#konzept"
+                       class="paint-link"
+                       data-text="Das Konzept">Das Konzept</a>
+                </li>
+
+                <li>
+                    <a href="#mission"
+                       class="paint-link"
+                       data-text="Unsere Mission">Unsere Mission</a>
+                </li>
+
+                <li>
+                    <a href="#events"
+                       class="paint-link"
+                       data-text="Events">Events</a>
+                </li>
+
+                <li>
+                    <a href="#kontakt"
+                       class="paint-link"
+                       data-text="Kontakt">Kontakt</a>
+                </li>
+
+                <li>
+                    <a href="https://www.instagram.com/artnsip_vienna/"
+                       class="instagram-link"
+                       target="_blank"
+                       rel="noopener noreferrer"
+                       aria-label="Instagram">
+
+                        <i class="fa-brands fa-instagram"></i>
+
+                    </a>
+                </li>
+
+                
+
+                <li>
+                    <a href="https://pretix.eu/artnsip.vienna/ilr/"
+                       class="ticket-btn"
+                       target="_blank"
+                       rel="noopener noreferrer">
+
+                        <i class="fa-solid fa-ticket"></i>
+
+                        <span>Tickets kaufen</span>
+
+                    </a>
+                </li>
+
+                
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+
+    <main>
+
+        <section class="hero" id="startseite">
+
+            <video class="hero-video"
+                   autoplay
+                   loop
+                   muted
+                   playsinline
+                   aria-hidden="true">
+
+                <source src="video/herovideo3.mp4" type="video/mp4">
+
+            </video>
+
+            <div class="hero-overlay"></div>
+
+            <div class="hero-container">
+
+                <div class="hero-content">
+
+                    <h1>
+                        Paint.<br>
+                        <span>Sip.</span><br>
+                        Vibe.
+                    </h1>
+
+                    <h2>
+                        Kunst, Musik und Kreativität
+                        für einen guten Zweck.
+                    </h2>
+
+                    <p>
+                        Art’n’Sip Vienna verbindet kreative Art-Sessions,
+                        DJ-Musik, Drinks und gemeinsames Erleben
+                        mit sozialem Engagement.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section class="first-section" id="konzept">
+
+            <div class="concept-heading">
+        
+                <span class="section-label">Das Konzept</span>
+        
+                <h2>Kunst <span>trifft</span> Musik.</h2>
+        
+                <p>Drei Elemente. Ein einzigartiges Erlebnis.</p>
+        
+            </div>
+        
+        
+            <div class="concept-container">
+        
+                <!-- PAINT -->
+        
+                <article class="concept-card paint-card" tabindex="0">
+        
+                    <div class="concept-icon paint-icon" aria-hidden="true">
+        
+                        <span class="paint-stroke"></span>
+        
+                        <i class="fa-solid fa-paintbrush"></i>
+        
+                    </div>
+        
+                    <h3>Paint.</h3>
+        
+                    <p>Kunst &amp; Kreativität</p>
+        
+                </article>
+        
+        
+                <!-- SIP -->
+        
+                <article class="concept-card drink-card" tabindex="0">
+        
+                    <div class="concept-icon drink-icon" aria-hidden="true">
+        
+                        <i class="fa-solid fa-wine-glass glass-left"></i>
+        
+                        <i class="fa-solid fa-wine-glass glass-right"></i>
+        
+                        <span class="spark spark-one"></span>
+        
+                        <span class="spark spark-two"></span>
+        
+                        <span class="spark spark-three"></span>
+        
+                    </div>
+        
+                    <h3>Sip.</h3>
+        
+                    <p>Welcome Drink &amp; Snacks</p>
+        
+                </article>
+        
+        
+                <!-- VIBE -->
+        
+                <article class="concept-card music-card" tabindex="0">
+        
+                    <div class="concept-icon music-icon" aria-hidden="true">
+        
+                        <i class="fa-solid fa-headphones"></i>
+        
+                        <i class="fa-solid fa-music note-one"></i>
+        
+                        <i class="fa-solid fa-music note-two"></i>
+        
+                        <div class="equalizer">
+        
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                            <span></span>
+        
+                        </div>
+        
+                    </div>
+        
+                    <h3>Vibe.</h3>
+        
+                    <p>DJ-Musik &amp; gute Stimmung</p>
+        
+                </article>
+        
+            </div>
+        
+        </section>
+        
+        <section class="about-section" id="ueber-uns">
+
+            <div class="about-heading">
+        
+                <span class="section-label">Über uns</span>
+        
+            </div>
+        
+        
+            <div class="about-container">
+        
+                <div class="about-left">
+
+                    <h2>
+                        Kreativität<br>
+                        mit <span class="about-heart">Herz.</span>
+                    </h2>
+                
+                    <div class="about-year">
+                        Seit 2025 · Vienna
+                    </div>
+                
+                </div>
+        
+        
+                <div class="about-right">
+        
+                    <p>
+                        <strong>Art’n’Sip wurde 2025 gegründet.</strong>
+                        Nach erfolgreichen Events musste das Projekt aufgrund
+                        einer Verletzung vorübergehend pausieren.
+                    </p>
+        
+                    <p>
+                        Das Besondere an Art’n’Sip ist die Verbindung von
+                        <strong class="about-art">Kunst</strong>,
+                        <strong class="about-music">Musik</strong> und
+                        <strong class="about-social">sozialem Engagement.</strong>
+                    </p>
+        
+                </div>
+        
+            </div>
+        
+        </section>
+
+
+        <section class="mission-section" id="mission">
+
+            <div class="mission-container">
+        
+                <div class="mission-heading">
+        
+                    <p class="mission-label">Unsere Mission</p>
+        
+                    <h2>
+                        Gemeinsam<br>
+                        <span>Gutes tun.</span>
+                    </h2>
+        
+                    <p class="mission-intro">
+                        Mit den Einnahmen unserer Events unterstützen wir
+                        soziale und gemeinnützige Projekte.
+                    </p>
+        
+                </div>
+        
+        
+                <div class="mission-timeline">
+        
+                    <article class="mission-item mission-caritas">
+        
+                        <span class="mission-dot" aria-hidden="true"></span>
+        
+                        <div class="mission-item-heading">
+        
+                            <h3>2025.</h3>
+        
+                            <i class="fa-solid fa-gift"
+                               aria-hidden="true"></i>
+        
+                        </div>
+        
+                        <h4>Caritas</h4>
+        
+                        <p>
+                            Im Jahr 2025 konnten über die
+                            <strong>Caritas Weihnachtsgeschenke für Kinder</strong>
+                            finanziert werden.
+                        </p>
+        
+                    </article>
+        
+        
+                    <article class="mission-item mission-future">
+        
+                        <span class="mission-dot" aria-hidden="true"></span>
+        
+                        <div class="mission-item-heading">
+        
+                            <h3>Zukunft.</h3>
+        
+                            <i class="fa-solid fa-hand-holding-heart"
+                               aria-hidden="true"></i>
+        
+                        </div>
+        
+                        <h4>
+                            <a href="https://herzensmenschen.at/"
+                               target="_blank"
+                               rel="noopener noreferrer">
+        
+                                Herzensmenschen
+        
+                                <i class="fa-solid fa-arrow-up-right-from-square"
+                                   aria-hidden="true"></i>
+        
+                            </a>
+                        </h4>
+        
+                        <p>
+                            Künftig möchten wir unter anderem
+                             
+        
+                                Herzensmenschen
+        
+                             
+                            und weitere soziale Projekte unterstützen.
+                        </p>
+        
+                    </article>
+        
+                </div>
+        
+            </div>
+        
+        </section>
+        
+        <section class="events-section" id="events">
+
+            <div class="events-glow events-glow-orange" aria-hidden="true"></div>
+            <div class="events-glow events-glow-blue" aria-hidden="true"></div>
+            <div class="events-glow events-glow-small" aria-hidden="true"></div>
+        
+        
+            <div class="events-heading">
+        
+                <span class="section-label">Events &amp; Tickets</span>
+        
+                <h2>Zeit für <span>Kreativität.</span></h2>
+        
+            </div>
+        
+        
+            <div class="events-container">
+        
+                <div class="events-calendar-side">
+        
+                    <div class="events-calendar no-events" id="events-calendar">
+        
+                        <div class="calendar-body" id="calendar-body" inert>
+        
+                            <div class="calendar-header">
+        
+                                <button class="calendar-prev"
+                                        id="calendar-prev"
+                                        type="button"
+                                        aria-label="Vorheriger Monat">
+        
+                                    <i class="fa-solid fa-chevron-left"></i>
+        
+                                </button>
+        
+                                <span id="calendar-month"></span>
+        
+                                <button class="calendar-next"
+                                        id="calendar-next"
+                                        type="button"
+                                        aria-label="Nächster Monat">
+        
+                                    <i class="fa-solid fa-chevron-right"></i>
+        
+                                </button>
+        
+                            </div>
+        
+                            <div class="calendar-days" id="calendar-days"></div>
+        
+                        </div>
+        
+        
+                        <div class="calendar-overlay" id="calendar-overlay">
+        
+                            <div class="calendar-notice">
+        
+                                <i class="fa-regular fa-calendar-xmark"
+                                   aria-hidden="true"></i>
+        
+                                <h3>Derzeit keine Events geplant.</h3>
+        
+                                <p>Schau bald wieder vorbei.</p>
+        
+                            </div>
+        
+                        </div>
+        
+                    </div>
+        
+        
+                    <div class="event-countdown"
+                         id="event-countdown"
+                         aria-live="polite"
+                         hidden>
+        
+                        <span class="countdown-number"
+                              id="countdown-number"></span>
+        
+                        <div class="countdown-details">
+        
+                            <strong id="countdown-label"></strong>
+        
+                            <span id="countdown-date"></span>
+        
+                        </div>
+        
+                    </div>
+        
+        
+                    <div class="calendar-legend">
+        
+                        <span>
+        
+                            <i class="legend-today"></i>
+        
+                            Heute
+        
+                        </span>
+        
+                        <span id="legend-event" hidden>
+        
+                            <i class="legend-event"></i>
+        
+                            Event
+        
+                        </span>
+        
+                    </div>
+        
+                </div>
+        
+        
+                <div class="events-content">
+        
+                    <h3>Sei dabei.</h3>
+        
+                    <p class="events-description">
+                        Alle aktuellen Termine und verfügbaren Plätze
+                        findest du in unserem Ticketshop.
+                    </p>
+        
+                    <a href="https://pretix.eu/artnsip.vienna/ilr/"
+                       class="event-ticket-btn"
+                       target="_blank"
+                       rel="noopener noreferrer">
+        
+                        <i class="fa-solid fa-ticket"
+                           aria-hidden="true"></i>
+        
+                        <span>Zum Ticketshop</span>
+        
+                        <i class="fa-solid fa-arrow-up-right-from-square"
+                           aria-hidden="true"></i>
+        
+                    </a>
+        
+                </div>
+        
+            </div>
+        
+        </section>
+        
+        
+        <section class="contact-section" id="kontakt">
+
+            <div class="contact-container">
+        
+                <div class="contact-heading">
+        
+                    <span class="section-label">Kontakt</span>
+        
+                    <h2>Bleib mit uns <span>verbunden.</span></h2>
+        
+                </div>
+        
+        
+                <div class="contact-links">
+        
+                    <a href="https://www.instagram.com/artnsip_vienna/"
+                       class="contact-item contact-instagram"
+                       target="_blank"
+                       rel="noopener noreferrer">
+        
+                        <i class="fa-brands fa-instagram"
+                           aria-hidden="true"></i>
+        
+                        <h3>Instagram</h3>
+        
+                        <span>@artnsip_vienna</span>
+        
+                    </a>
+        
+        
+                    <a href="mailto:artnsip.vienna@gmail.com"
+                       class="contact-item contact-email">
+        
+                        <i class="fa-regular fa-envelope"
+                           aria-hidden="true"></i>
+        
+                        <h3>E-Mail</h3>
+        
+                        <span>artnsip.vienna@gmail.com</span>
+        
+                    </a>
+        
+                </div>
+        
+            </div>
+        
+        </section>
+
+       
+
+
+    </main>
+
+
+    <footer>
+
+        <ul>
+
+            <li>
+                <a href="Impressum.html">Impressum</a>
+            </li>
+
+            <li>
+                <a href="Datenschutz.html">Datenschutz</a>
+            </li>
+
+             
+        </ul>
+        <p class="copyright">
+            &copy; 2026 Art’n’Sip Vienna
+        </p>
+    </footer>
+    <div class="scroll-navigation">
+
+        <button class="scroll-button scroll-up"
+                id="scroll-up"
+                type="button"
+                aria-label="Nach oben scrollen"
+                title="Nach oben">
+    
+            <i class="fa-solid fa-chevron-up" aria-hidden="true"></i>
+    
+        </button>
+    
+        <button class="scroll-button scroll-down"
+                id="scroll-down"
+                type="button"
+                aria-label="Nach unten scrollen"
+                title="Nach unten">
+    
+            <i class="fa-solid fa-chevron-down" aria-hidden="true"></i>
+    
+        </button>
+    
+    </div>
+</body>
+
+
+
+<script src="javascript/calendar.js"></script>
+<script src="javascript/animations.js"></script>
+</html>

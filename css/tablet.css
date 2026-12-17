@@ -1,0 +1,796 @@
+@media screen and (min-width: 768px) and (max-width: 1023px) {
+
+    /* GLOBAL */
+
+    body {
+        overflow-x: hidden;
+    }
+
+
+    main > section {
+        max-width: 100%;
+
+        overflow: hidden;
+    }
+
+
+
+
+
+    /* HEADER & NAVIGATION */
+
+    .topnav {
+        position: relative;
+
+        flex-wrap: wrap;
+
+        gap: 0;
+
+        min-height: 90px;
+
+        padding: 15px 5%;
+    }
+
+
+    .topnav .logo {
+        width: 130px;
+        height: 60px;
+
+        font-size: 24px;
+    }
+
+
+    .topnav.menu-ready .icon {
+        display: flex;
+
+        align-items: center;
+        justify-content: center;
+
+        width: 48px;
+        height: 48px;
+
+        font-size: 28px;
+    }
+
+
+    .topnav ul {
+        display: flex;
+        flex-direction: column;
+
+        align-items: center;
+        justify-content: center;
+
+        gap: 28px;
+
+        width: 100%;
+
+        padding: 40px 25px;
+    }
+
+
+    .topnav.menu-ready ul {
+        position: absolute;
+
+        top: 100%;
+        left: 0;
+
+        max-height: calc(100dvh - 90px);
+
+        overflow-y: auto;
+
+        background-color: var(--colorbackground);
+
+        opacity: 0;
+        visibility: hidden;
+
+        transform: translateY(-15px);
+
+        pointer-events: none;
+
+        transition:
+            opacity 0.4s ease,
+            visibility 0.4s ease,
+            transform 0.4s ease;
+    }
+
+
+    .topnav.menu-ready.menu-open ul {
+        opacity: 1;
+        visibility: visible;
+
+        transform: translateY(0);
+
+        pointer-events: auto;
+    }
+
+
+    .topnav ul li a {
+        font-size: 18px;
+    }
+
+
+    .topnav .instagram-link {
+        font-size: 28px;
+    }
+
+
+    .topnav .ticket-btn {
+        padding: 12px 28px;
+
+        font-size: 16px;
+    }
+
+
+
+
+
+    /* HERO */
+
+    .hero {
+        min-height: 100vh;
+        min-height: 100svh;
+
+        padding: 140px 6% 90px;
+    }
+
+
+    .hero-video {
+        object-fit: cover;
+        object-position: center;
+    }
+
+
+    .hero-content {
+        max-width: 600px;
+    }
+
+
+    .hero-content h1 {
+        margin-bottom: 30px;
+
+        font-size: clamp(95px, 12vw, 125px);
+    }
+
+
+    .hero-content h2 {
+        max-width: 500px;
+
+        font-size: 28px;
+
+        line-height: 1.4;
+    }
+
+
+    .hero-content p {
+        max-width: 480px;
+
+        font-size: 16px;
+
+        line-height: 1.8;
+    }
+
+
+    .hero::after {
+        height: 150px;
+    }
+
+
+
+
+
+    /* DAS KONZEPT */
+
+    .first-section {
+        min-height: auto;
+
+        padding: 90px 5% 100px;
+    }
+
+
+    .concept-heading {
+        margin-bottom: 50px;
+    }
+
+
+    .section-label {
+        font-size: 12px;
+
+        letter-spacing: 3px;
+    }
+
+
+    .first-section h2 {
+        font-size: clamp(55px, 8vw, 75px);
+    }
+
+
+    .concept-heading p {
+        font-size: 16px;
+    }
+
+
+    .concept-container {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+
+        gap: 20px;
+    }
+
+
+    .concept-card {
+        padding: 10px 12px 25px;
+    }
+
+
+    .concept-card:not(:last-child)::after {
+        top: 30px;
+        right: -10px;
+
+        height: 180px;
+    }
+
+
+    .concept-card h3 {
+        font-size: 40px;
+    }
+
+
+    .concept-card p {
+        font-size: 14px;
+
+        line-height: 1.6;
+    }
+
+
+    .concept-icon {
+        width: 130px;
+        height: 130px;
+
+        margin-bottom: 15px;
+
+        font-size: 55px;
+    }
+
+
+    .drink-icon {
+        font-size: 48px;
+    }
+
+
+    .paint-stroke {
+        width: 95px;
+    }
+
+
+
+
+
+    /* ÜBER UNS */
+
+    .about-section {
+        min-height: auto;
+
+        padding: 90px 5% 100px;
+    }
+
+
+    .about-heading {
+        margin-bottom: 50px;
+    }
+
+
+    .about-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+        gap: 5%;
+    }
+
+
+    .about-left h2 {
+        font-size: clamp(50px, 7vw, 72px);
+    }
+
+
+    .about-year {
+        margin-top: 30px;
+
+        font-size: 11px;
+
+        letter-spacing: 2px;
+    }
+
+
+    .about-right {
+        padding-left: 25px;
+    }
+
+
+    .about-right p {
+        margin-bottom: 25px;
+
+        font-size: 16px;
+
+        line-height: 1.85;
+    }
+
+
+    .about-section::before,
+    .about-section::after {
+        width: 70%;
+        height: 85%;
+    }
+
+
+
+
+
+    /* UNSERE MISSION */
+
+    .mission-section {
+        min-height: auto;
+
+        padding: 100px 5%;
+    }
+
+
+    .mission-heading {
+        margin-bottom: 65px;
+    }
+
+
+    .mission-label {
+        font-size: 12px;
+
+        letter-spacing: 3px;
+    }
+
+
+    .mission-heading h2 {
+        font-size: clamp(55px, 8vw, 75px);
+    }
+
+
+    .mission-intro {
+        max-width: 600px;
+
+        font-size: 18px;
+
+        line-height: 1.8;
+    }
+
+
+
+
+
+    /* HORIZONTAL TIMELINE */
+
+    .mission-timeline {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+        gap: 10%;
+    }
+
+
+    .mission-item {
+        min-width: 0;
+
+        padding-top: 35px;
+    }
+
+
+    .mission-item-heading {
+        gap: 15px;
+
+        margin-bottom: 18px;
+    }
+
+
+    .mission-item-heading h3 {
+        font-size: clamp(42px, 5vw, 55px);
+
+        letter-spacing: 2px;
+    }
+
+
+    .mission-item-heading i {
+        font-size: 42px;
+    }
+
+
+    .mission-item h4 {
+        font-size: 22px;
+    }
+
+
+    .mission-item h4 a {
+        flex-wrap: wrap;
+
+        overflow-wrap: anywhere;
+    }
+
+
+    .mission-item p {
+        font-size: 16px;
+
+        line-height: 1.8;
+    }
+
+
+
+
+
+    /* EVENTS & TICKETS */
+
+    .events-section {
+        min-height: auto;
+
+        padding: 90px 5% 110px;
+    }
+
+
+    .events-heading {
+        margin-bottom: 50px;
+    }
+
+
+    .events-heading .section-label {
+        font-size: 12px;
+
+        letter-spacing: 3px;
+    }
+
+
+    .events-heading h2 {
+        font-size: clamp(55px, 8vw, 75px);
+    }
+
+
+    .events-container {
+        grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+
+        align-items: center;
+
+        gap: 35px;
+
+        max-width: 900px;
+    }
+
+
+    .events-calendar-side {
+        width: 100%;
+        min-width: 0;
+    }
+
+
+
+
+
+    /* TABLET CALENDAR */
+
+    .events-calendar {
+        width: 100%;
+        height: 340px;
+
+        padding: 16px;
+    }
+
+
+    .calendar-header {
+        gap: 10px;
+
+        margin-bottom: 15px;
+
+        font-size: 18px;
+    }
+
+
+    .calendar-prev,
+    .calendar-next {
+        width: 38px;
+        height: 38px;
+
+        font-size: 12px;
+    }
+
+
+    .calendar-days {
+        gap: 3px;
+    }
+
+
+    .calendar-days span {
+        width: 100%;
+        max-width: 32px;
+        height: 30px;
+
+        font-size: 13px;
+    }
+
+
+    .calendar-days .calendar-weekday {
+        font-size: 11px;
+    }
+
+
+    .calendar-overlay {
+        padding: 15px;
+    }
+
+
+    .calendar-notice {
+        max-width: 280px;
+
+        padding: 24px 12px;
+    }
+
+
+    .calendar-notice i {
+        font-size: 30px;
+    }
+
+
+    .calendar-notice h3 {
+        font-size: 16px;
+    }
+
+
+    .calendar-notice p {
+        font-size: 13px;
+    }
+
+
+    .event-countdown {
+        gap: 15px;
+
+        padding: 20px 0;
+    }
+
+
+    .countdown-number {
+        font-size: 50px;
+    }
+
+
+    .countdown-details strong {
+        font-size: 14px;
+    }
+
+
+    .countdown-details span {
+        font-size: 12px;
+    }
+
+
+
+
+
+    /* EVENTS CONTENT */
+
+    .events-content {
+        min-width: 0;
+    }
+
+
+    .events-content h3 {
+        top: auto;
+        left: auto;
+
+        margin-bottom: 20px;
+
+        font-size: 38px;
+    }
+
+
+    .events-description {
+        top: auto;
+        left: auto;
+
+        width: 100%;
+
+        margin-bottom: 30px;
+
+        font-size: 16px;
+
+        line-height: 1.8;
+    }
+
+
+    .event-ticket-btn {
+        top: auto;
+        left: auto;
+
+        width: 225px;
+        max-width: 100%;
+
+        min-height: 52px;
+
+        font-size: 13px;
+    }
+
+
+    .events-glow-orange {
+        left: -60px;
+        bottom: 20px;
+
+        width: 380px;
+        height: 300px;
+    }
+
+
+    .events-glow-blue {
+        top: 60px;
+        right: -60px;
+
+        width: 420px;
+        height: 350px;
+    }
+
+
+
+
+
+    /* KONTAKT */
+
+    .contact-section {
+        min-height: auto;
+
+        padding: 90px 5% 110px;
+    }
+
+
+    .contact-heading {
+        margin-bottom: 55px;
+    }
+
+
+    .contact-heading h2 {
+        font-size: clamp(55px, 8vw, 75px);
+    }
+
+
+    .contact-links {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+
+        gap: 30px;
+
+        max-width: 700px;
+    }
+
+
+    .contact-item {
+        min-width: 0;
+
+        padding: 10px 15px 20px;
+    }
+
+
+    .contact-item i {
+        margin-bottom: 18px;
+
+        font-size: 40px;
+    }
+
+
+    .contact-item h3 {
+        font-size: 22px;
+    }
+
+
+    .contact-item span {
+        max-width: 100%;
+
+        font-size: 16px;
+
+        overflow-wrap: anywhere;
+    }
+
+
+
+
+
+    /* FOOTER */
+
+    footer {
+        padding: 30px 5%;
+    }
+
+
+    footer ul {
+        gap: 30px;
+    }
+
+
+    footer a {
+        font-size: 14px;
+    }
+
+
+    footer .copyright {
+        font-size: 12px;
+    }
+
+
+
+
+
+    /* SCROLL NAVIGATION */
+
+    .scroll-navigation {
+        right: 20px;
+        bottom: calc(30px + env(safe-area-inset-bottom, 0px));
+
+        gap: 10px;
+    }
+
+
+    .scroll-button {
+        width: 46px;
+        height: 46px;
+
+        font-size: 16px;
+    }
+
+
+    .scroll-down:not(.is-visible) {
+        display: none;
+    }
+
+
+
+
+
+    /* TABLET SCROLL REVEAL */
+
+    .paint-card.scroll-reveal {
+        --reveal-x: -40px;
+    }
+
+
+    .drink-card.scroll-reveal {
+        --reveal-y: 40px;
+    }
+
+
+    .music-card.scroll-reveal {
+        --reveal-x: 40px;
+    }
+
+
+    .about-left.scroll-reveal,
+    .events-calendar-side.scroll-reveal,
+    .contact-instagram.scroll-reveal {
+        --reveal-x: -50px;
+    }
+
+
+    .about-right.scroll-reveal,
+    .events-content.scroll-reveal,
+    .contact-email.scroll-reveal {
+        --reveal-x: 50px;
+    }
+
+
+
+
+
+    /* TABLET TIMELINE ANIMATION */
+
+    .mission-section .mission-timeline {
+        --timeline-item-distance: -40px;
+    }
+
+
+
+
+
+    /* REDUCED MOTION */
+
+    @media (prefers-reduced-motion: reduce) {
+
+        .topnav ul,
+        .scroll-button {
+            transition: none;
+        }
+
+    }
+
+}
